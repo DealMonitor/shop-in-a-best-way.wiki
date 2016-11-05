@@ -2,7 +2,7 @@ Do you love to shop online? Ever felt frustrated for missing any deals of offers
 
 ### 1. Make the best use of festive sales 
 
-The festive sales comes twice or thrice a year with amazing offers on almost all of the categories. The fashion and electronic are the top and wished categories from the top online stores such as Flipkart and Amazon. Flipkart mobiles and [Flipkart Laptop Offers](http://www.dealmonitor.in/flipkart-laptops-hp-dell-lenovo-asus-offers-laptop-exchange-offers/) are the most exciting and impressive deals during the complete sale. In order to grab your most wished product at lowest price, then make a note of upcoming festive sales. You can get up to 80-90% Off on most of the products during these sales.
+The festive sales comes twice or thrice a year with amazing offers on almost all of the categories. The fashion and electronic are the top and wished categories from the top online stores such as Flipkart and Amazon. Flipkart mobiles and [Best Flipkart Laptops](http://www.dealmonitor.in/flipkart-laptops-hp-dell-lenovo-asus-offers-laptop-exchange-offers/) are the most exciting and impressive deals during the complete sale. In order to grab your most wished product at lowest price, then make a note of upcoming festive sales. You can get up to 80-90% Off on most of the products during these sales.
 
 ### 2. Be on time
 
